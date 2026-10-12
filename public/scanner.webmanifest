@@ -1,0 +1,12 @@
+{
+  "name": "Minimarket skaner",
+  "short_name": "Minimarket",
+  "description": "Telefon kamerasi bilan shtrix-kod skanerlash: savdo va tovarlarga kod biriktirish",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6fb",
+  "theme_color": "#1668f2",
+  "icons": [
+    { "src": "/scanner-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "minimarket-relay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Telefon skaner uchun internet vositachi server",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test-relay.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1668f2" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Minimarket" />
+    <link rel="manifest" href="/scanner.webmanifest" />
+    <link rel="icon" href="/scanner-icon.png" />
+    <link rel="apple-touch-icon" href="/scanner-icon.png" />
+    <title>Minimarket skaner</title>
+    <script type="module" crossorigin src="/assets/scanner-DqxUIewl.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="stylesheet" crossorigin href="/assets/scanner-CX-fTQeU.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="top">
+        <div class="logo"><img src="/scanner-icon.png" alt="" /></div>
+        <div class="grow">
+          <div class="title">Minimarket skaner</div>
+          <div class="status" id="status">Kassaga ulanmoqda…</div>
+        </div>
+      </header>
+
+      <nav class="tabs">
+        <button class="tab active" data-tab="sale">🛒 Savdo</button>
+        <button class="tab" data-tab="attach">🏷 Shtrix-kod biriktirish</button>
+      </nav>
+
+      <div class="mode" id="mode" hidden></div>
+
+      <!-- Shtrix-kod biriktirish: tovarni tanlash -->
+      <section id="attach" hidden>
+        <div class="picked" id="picked" hidden>
+          <span class="icon" id="pickedIcon"></span>
+          <div class="grow">
+            <div class="pname" id="pickedName"></div>
+            <div class="pcodes" id="pickedCodes"></div>
+          </div>
+          <button class="ghost" id="unpick">O'zgartirish</button>
+        </div>
+        <div id="finder">
+          <input id="q" class="search" placeholder="Tovar nomini yozing (masalan: cola)" autocomplete="off" />
+          <ul class="plist" id="plist"></ul>
+        </div>
+      </section>
+
+      <div class="cam" id="cam">
+        <video id="video" playsinline muted></video>
+        <div class="frame"><div class="line"></div></div>
+        <div class="flash" id="flash"></div>
+        <button class="start" id="start">📷 Kamerani yoqish</button>
+        <button class="torch" id="torch" hidden>🔦</button>
+      </div>
+
+      <form class="manual" id="manual">
+        <input id="code" inputmode="numeric" autocomplete="off" placeholder="Kodni qo'lda yozish" />
+        <button type="submit">Yuborish</button>
+      </form>
+
+      <div class="hint" id="hint"></div>
+      <ul class="log" id="log"></ul>
+
+      <details class="help">
+        <summary>Telefonga ilova sifatida qo'shish</summary>
+        <p><b>Android (Chrome):</b> yuqoridagi ⋮ menyu → «Bosh ekranga qo'shish» (Add to Home screen).</p>
+        <p><b>iPhone (Safari):</b> pastdagi «Ulashish» ⬆️ → «Bosh ekranga» (Add to Home Screen).</p>
+        <p>Keyin telefoningizda «Minimarket» belgisi paydo bo'ladi — har safar shu orqali kirasiz.</p>
+      </details>
+    </div>
+  </body>
+</html>
